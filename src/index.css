@@ -1,0 +1,9 @@
+ body{
+
+    --twitter-color: #1da1f999;
+    --twitter-background: #e6ecf0;
+ }
+ .App{
+   display: flex;
+  
+ }

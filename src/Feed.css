@@ -1,0 +1,25 @@
+  .feed{
+
+
+    flex: 0.7;
+    border-right: 1px solid var(--twitter-color);
+   /* min-width: fit-content; */
+   overflow-y: scroll;
+
+  }
+  .feed__h2 {
+  
+    position: sticky;
+    top: 0;
+    background-color: white;
+    z-index: 100;
+    /* padding: 15px 20px; */
+    border-bottom: 1px solid var(--twitter-color);
+  } 
+  .feed::-webkit-scrollbar {
+    display: none;
+  }
+    .feed {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
